@@ -1,0 +1,16 @@
+
+================================================
+EDA REPORT
+================================================
+
+1. Total Weekly Sales: 6737218987.11
+
+2. Average Weekly Sales: 1046964.8775617715
+
+3. Maximum Weekly Sales: 3818686.45
+
+4. Minimum Weekly Sales: 209986.25
+
+5. Correlation analysis completed.
+
+6. Visualizations generated successfully.

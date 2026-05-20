@@ -1,0 +1,12 @@
+
+========================================
+KPI SUMMARY
+========================================
+
+Total Weekly Sales: 6737218987.11
+
+Average Weekly Sales: 1046964.8775617715
+
+Maximum Weekly Sales: 3818686.45
+
+Minimum Weekly Sales: 209986.25
